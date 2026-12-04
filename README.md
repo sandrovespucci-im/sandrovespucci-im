@@ -1,6 +1,6 @@
 ### Sandro Vespucci
 
-I help small businesses understand how they actually work, and then put data and AI where it pays off. I do this through [Ai'm](https://theim.it), from Lecce, Italy.
+I help small businesses understand how they actually work, and then put data and AI where it pays off. I do this through [Azeon](https://www.linkedin.com/company/azeon-it), an AI automation agency, from Lecce, Italy.
 
 #### Vault
 
