@@ -2,9 +2,9 @@
 
 I help small businesses understand how they actually work, and then put data and AI where it pays off. I do this through [Azeon](https://www.linkedin.com/company/azeon-it), an AI automation agency, from Lecce, Italy.
 
-#### Vault
+#### Vault Radar
 
-Most of my time goes into [Vault](https://vault-radar.it): a work memory for AI assistants that belongs to the person, not to the assistant.
+Most of my time goes into [Vault Radar](https://vault-radar.it): a work memory for AI assistants that belongs to the person, not to the assistant.
 
 It holds the people, commitments, appointments and documents of someone's working life, and the assistants that person already uses can read it and add to it. The person sees what is held and where each item came from. What a model infers stays a proposal until the person confirms it.
 
